@@ -42,19 +42,64 @@ Acts like an AI brain switching context between tasks.
 
 🎤 Voice Feedback for actions (“Canvas Cleared”).
 
-🎮 Gesture Map
-Mode  Activation Gesture  Gestures Inside Mode
-Mouse Mode  ✋ Open Palm  👉 Index finger = move mouse
-✌️ Index + Middle = left click
-Drawing Mode  👍 Thumbs Up  👉 Index = draw
-✌️ V shape = change color
-🖐 Wipe = clear canvas
-Scroll Mode  ✌️ Peace Sign  🤚 Hand up/down = scroll up/down
-Right Click Mode  👊 Closed Fist  👍 Thumb Out = Right Click
-Drag & Drop Mode  🤞 Pinch Gesture  ✊ Pinch + Move = Drag
-✋ Release = Drop
-Virtual Keyboard  🖖 Vulcan Salute  Point to key = Press
-App Switcher  🤟 Rock Gesture  Swipe hand left/right = Alt+Tab
+
+## 🎮 Gesture Map  
+
+### 🖱 Mouse Mode  
+- **Activation Gesture:** ✋🏻 Open Palm  
+- **Gestures:**  
+  - 👉🏻 Index Finger → Move Cursor  
+  - ✌🏻 Index + Middle → Left Click  
+
+---
+
+### ✏️ Drawing Mode  
+- **Activation Gesture:** 👍🏻 Thumbs Up  
+- **Gestures:**  
+  - 👉🏻 Index Finger → Draw  
+  - ✌🏻 V Sign → Change Color  
+  - 🖐🏻 Wipe Motion → Clear Canvas  
+
+---
+
+### 📜 Scroll Mode  
+- **Activation Gesture:** ✌🏻 Peace Sign  
+- **Gestures:**  
+  - 🤚🏻 Hand Up → Scroll Up  
+  - 🤚🏻 Hand Down → Scroll Down  
+
+---
+
+### 🖱 Right Click Mode  
+- **Activation Gesture:** 👊🏻 Closed Fist  
+- **Gestures:**  
+  - 👍🏻 Thumb Out → Right Click  
+
+---
+
+### 📂 Drag & Drop Mode  
+- **Activation Gesture:** 🤞🏻 Pinch Gesture  
+- **Gestures:**  
+  - ✊🏻 Pinch + Move → Drag  
+  - ✋🏻 Release → Drop  
+
+---
+
+### ⌨️ Virtual Keyboard  
+- **Activation Gesture:** 🖖🏻 Vulcan Salute  
+- **Gestures:**  
+  - 👉🏻 Point to Key → Press  
+
+---
+
+### 🔄 App Switcher  
+- **Activation Gesture:** 🤟🏻 Rock Gesture  
+- **Gestures:**  
+  - 👋🏻 Swipe Left → Switch App Left  
+  - 👋🏻 Swipe Right → Switch App Right
+
+
+
 🛠 Installation
 1. Clone the Repository
 git clone https://github.com/your-username/ai-virtual-mouse.git
@@ -105,7 +150,7 @@ AI-Virtual-Mouse/
 
 🌟 Future Enhancements
 
-✋ Multi-hand support (two-hand gestures).
+🤚🏻 Multi-hand support (two-hand gestures).
 
 🎙 Voice + Gesture hybrid commands.
 
@@ -115,13 +160,13 @@ AI-Virtual-Mouse/
 
 🏆 Acknowledgements
 
-Mediapipe
+** Mediapipe
 
-OpenCV
+** OpenCV
 
-PyAutoGUI
+** PyAutoGUI
 
-🤝 Support
+## Support
 If you find this project helpful, please give it a ⭐️ on GitHub!
 
 📞 Contact

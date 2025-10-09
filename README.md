@@ -117,23 +117,6 @@ It introduces **AI Mode Thinking**, a smart mechanism that switches between mode
 
 ---
 
-## ⚙️ Requirements
-
-```bash
-Python 3.8+
-OpenCV
-Mediapipe
-PyAutoGUI
-Pyttsx3
-Numpy
-
-Install all dependencies:
-
-pip install opencv-python mediapipe pyautogui pyttsx3 numpy
-
-
----
-
 📸 How It Works
 
 1. 🧠 Webcam detects your hand landmarks using MediaPipe
@@ -157,25 +140,6 @@ Your stars help this project grow and reach more developers ❤️
 
 Developed with ❤️ by Himanshu Bali 💻👨‍💻🚀
 
-
-
-📦 Requirements
-
-Python 3.8+
-
-OpenCV
-
-Mediapipe
-
-PyAutoGUI
-
-Pyttsx3 (for voice feedback)
-
-Numpy
-
-Install all with:
-
-pip install opencv-python mediapipe pyautogui pyttsx3 numpy
 
 📸 How It Works
 

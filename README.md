@@ -1,6 +1,6 @@
 
 
-<h1 align="center"> ⭐ AI VIRTUAL MOUSE 🖱️ & Gesture Control System</h1>
+<h1 align="center"> ⭐ AI VIRTUAL MOUSE 🖱️ & Gesture Control System ⭐</h1>
 
 <p align="center">
   <b>An advanced AI-powered virtual mouse system that lets you control your computer using hand gestures </b><br>

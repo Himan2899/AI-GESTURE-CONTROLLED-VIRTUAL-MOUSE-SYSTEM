@@ -3,7 +3,7 @@
 <h1 align="center">🖱️ AI Virtual Mouse + Gesture Control System</h1>
 
 <p align="center">
-  <b>An advanced AI-powered virtual mouse system that lets you control your computer using hand gestures 🤖🖐️</b><br>
+  <b>An advanced AI-powered virtual mouse system that lets you control your computer using hand gestures </b><br>
   Built with <b>OpenCV</b> · <b>MediaPipe</b> · <b>PyAutoGUI</b>  
 </p>
 
@@ -136,52 +136,11 @@ pip install opencv-python mediapipe pyautogui pyttsx3 numpy
 
 📸 How It Works
 
-1. 🧠 Webcam detects your hand landmarks using MediaPipe.
-
-
+1. 🧠 Webcam detects your hand landmarks using MediaPipe
 2. ⚙️ AI Mode Thinking determines the active mode.
-
-
 3. 🔁 System switches to the appropriate mode (Drawing, Scrolling, etc.).
-
-
 4. 🖥️ Executes sub-gestures for that mode.
-
-
 5. 🔔 Displays notifications + 🎤 voice feedback for clarity.
-
-
-
-
----
-
-🌟 Future Enhancements
-
-> Planned upgrades to make it even more futuristic 🚀
-
-
-
-🧩 Gesture customization interface
-
-🧠 Deep learning model for gesture accuracy
-
-🌍 Multi-language voice feedback
-
-📱 Cross-platform support
-
-
-
-
-🏆 Acknowledgements
-
-Special thanks to these amazing open-source libraries:
-
-MediaPipe
-
-OpenCV
-
-PyAutoGUI
-
 
 
 💫 Support the Project
@@ -197,18 +156,6 @@ Your stars help this project grow and reach more developers ❤️
 📧 Email: himanshuofficialuserid@gmail.com
 
 Developed with ❤️ by Himanshu Bali 💻👨‍💻🚀
-
-
----
-
-<p align="center">
-  <i>“AI meets Human Gesture — redefining the way we interact with technology.”</i>
-</p>
-```
----
-
-Would you like me to add a project logo/banner section (e.g., an AI-hand + mouse themed banner at the top) or GIF previews (showing gestures in action)?
-Those additions can make your README look like a professional open-source showcase on GitHub.
 
 
 
@@ -242,20 +189,6 @@ pip install opencv-python mediapipe pyautogui pyttsx3 numpy
 
 🌟 Shows notifications + voice feedback for clarity.
 
-
-
-🌟 Future Enhancements
-
-🏆 Acknowledgements
-
-** Mediapipe
-
-** OpenCV
-
-** PyAutoGUI
-
-## Support
-If you find this project helpful, please give it a ⭐️ on GitHub!
 
 📞 Contact
 For any queries or support, please reach out to us through:

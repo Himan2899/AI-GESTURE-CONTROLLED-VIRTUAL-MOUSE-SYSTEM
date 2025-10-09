@@ -141,18 +141,13 @@ Executes sub-gestures specific to the mode.
 
 Shows notifications + voice feedback for clarity.
 
-📁 Project Structure
-AI-Virtual-Mouse/
-│── main.py              # Main application
-│── requirements.txt     # Dependencies
-│── README.md            # Documentation
-│── drawings/            # Saved drawing files
+
 
 🌟 Future Enhancements
 
-🤚🏻 Multi-hand support (two-hand gestures).
+### **🤚🏻 Multi-hand support (two-hand gestures)**.
 
-🎙 Voice + Gesture hybrid commands.
+### **🎙 Voice + Gesture hybrid commands**.
 
 🖥 Cross-platform support (Windows, Mac, Linux).
 

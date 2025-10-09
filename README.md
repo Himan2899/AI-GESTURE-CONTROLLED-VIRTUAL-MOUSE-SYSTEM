@@ -12,8 +12,7 @@
   <img src="https://img.shields.io/badge/OpenCV-Enabled-success?logo=opencv" alt="OpenCV">
   <img src="https://img.shields.io/badge/Mediapipe-Integrated-orange?logo=google" alt="Mediapipe">
   <img src="https://img.shields.io/badge/PyAutoGUI-Automation-purple" alt="PyAutoGUI">
-  <img src="https://img.shields.io/github/stars/your-username/AI-Virtual-Mouse?style=social" alt="GitHub Stars">
-</p>
+  
 
 ---
 

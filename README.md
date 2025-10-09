@@ -99,18 +99,6 @@ Acts like an AI brain switching context between tasks.
   - 👋🏻 Swipe Right → Switch App Right
 
 
-
-🛠 Installation
-1. Clone the Repository
-git clone https://github.com/your-username/ai-virtual-mouse.git
-cd ai-virtual-mouse
-
-2. Install Dependencies
-pip install -r requirements.txt
-
-3. Run the Application
-python main.py
-
 📦 Requirements
 
 Python 3.8+
@@ -131,27 +119,19 @@ pip install opencv-python mediapipe pyautogui pyttsx3 numpy
 
 📸 How It Works
 
-Webcam detects your hand landmarks using Mediapipe.
+🌟 Webcam detects your hand landmarks using Mediapipe.
 
-AI Mode Thinking checks which mode gesture you perform.
+🌟 AI Mode Thinking checks which mode gesture you perform.
 
-Switches into that mode (e.g., Drawing, Scrolling).
+🌟 Switches into that mode (e.g., Drawing, Scrolling).
 
-Executes sub-gestures specific to the mode.
+🌟 Executes sub-gestures specific to the mode.
 
-Shows notifications + voice feedback for clarity.
+🌟 Shows notifications + voice feedback for clarity.
 
 
 
 🌟 Future Enhancements
-
-### **🤚🏻 Multi-hand support (two-hand gestures)**.
-
-### **🎙 Voice + Gesture hybrid commands**.
-
-🖥 Cross-platform support (Windows, Mac, Linux).
-
-🧠 ML-powered gesture customization.
 
 🏆 Acknowledgements
 
